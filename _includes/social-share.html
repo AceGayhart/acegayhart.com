@@ -10,7 +10,7 @@
     <i class="fab fa-fw fa-bluesky" aria-hidden="true"></i><span> Bluesky</span>
   </a>
 
-  <a href="https://www.threads.com/intent/post?text={{ page.title | url_encode }}%20{{ page.url | absolute_url | url_encode }}" class="btn btn--threads" aria-label="Share on Threads" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="{{ site.data.ui-text[locale].share_on_label | default: 'Share on' }} Threads">
+  <a href="https://www.threads.com/intent/post?text={{ page.title | url_encode }}&url={{ page.url | absolute_url | url_encode }}" class="btn btn--threads" aria-label="Share on Threads" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="{{ site.data.ui-text[locale].share_on_label | default: 'Share on' }} Threads">
     <i class="fab fa-fw fa-threads" aria-hidden="true"></i><span> Threads</span>
   </a>
 
